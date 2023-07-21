@@ -54,6 +54,6 @@ The Mediator implementation is probably too complex for its current purpose. It 
 
 ## Contributions welcome!
 
-Please note that CONTROL-CORE was a product of largely two research developers' part-time work and six Google Summer of Code contributors. If you find a bug, please create a bug report. If you think you have a fix, feel free to create a pull request.
+Please note that as of 2023 summer, CONTROL-CORE is a product of largely two research developers' part-time work and six Google Summer of Code contributors. If you find a bug, please create a bug report. Feel free to create a pull request if you have a fix.
 
 Hope you will find CONTROL-CORE a pleasant IDE!
