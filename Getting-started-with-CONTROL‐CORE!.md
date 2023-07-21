@@ -1,0 +1,46 @@
+Hi and Welcome to the CONTROL-CORE wiki! 
+
+CONTROL-CORE is an Integrated Development Environment (IDE) for closed-loop neuromodulation control systems.
+
+Are you new to CONTROL-CORE? Then you are in the right place. Let's get started. Here we will provide you with some helpful pointers to get started.
+
+CONTROL-CORE is a collection of project repositories.
+
+# concore
+At the core is the concore repository. This repository!
+
+concore is the protocol of CONTROL-CORE.
+
+Here, we will learn how to write a concore study from a non-concore program. 
+
+Head to our [ReadTheDocs](https://control-core.readthedocs.io/en/latest/index.html) and follow through the steps for [Installation](https://control-core.readthedocs.io/en/latest/installation.html) and [use case](https://control-core.readthedocs.io/en/latest/usage.html).
+
+[concore-lite](https://github.com/ControlCore-Project/concore-lite) is a minimal tutorial repository. It provides a minimal complete example, an ideal place to get a quick understanding of CONTROL-CORE.
+
+# concore editor
+
+concore editor functions as the front end for concore. You just need to open it on browser and run it. 
+
+How to run concore editor to compose and run neuromodulation control systems?
+
+Please read the respective documentation [here](https://control-core.readthedocs.io/en/latest/concoreeditor.html).
+
+# Documentation
+
+Please note the ReadTheDocs documentation source code is configured from (here)[https://github.com/pradeeban/documentation/], a fork of the respective [documentation](https://github.com/ControlCore-Project/documentation/) repository at controlcore-project.
+
+Want your changes in the ReadTheDocs? Send a pull request (to that repository)[https://github.com/pradeeban/documentation/] and alert Pradeeban. Once Pradeeban merges your pull request and clicks a button, your documentation will be live in the [ReadTheDocs]((https://control-core.readthedocs.io/)! Please make sure you are aware of the rst format before such pull requests, though.
+
+# Mediator
+
+The Mediator is a cloud-based framework to facilitate inter-organization studies/workflows that span programs over the Internet.
+
+To understand how Mediator is configured and used, you can go to the [Mediator repository](https://github.com/ControlCore-Project/Mediator). The Mediator may go down occasionally (like, once in 4 months). The README has sufficient details on troubleshooting.
+
+However, the exact information about the CONTROL-CORE Mediator deployment is in a [private repository](https://github.com/ControlCore-Project/Mediator20). This repository itself may be outdated. But some hard-coded URLs in the README, combined with the Mediator README, will serve as good learning material to finetune and troubleshoot the Mediator.
+
+The CONTROL-CORE website is hosted on AWS, on the same server as the Mediator. However, the Website is largely empty.
+
+# concore-studies
+
+[concore-studies](https://github.com/ControlCore-Project/concore-studies) repository is a place to curate community-contributed studies. For now, it may appear nearly empty. But it has the workflows configured. Please do not try to commit any studies to it manually. The contributions come from the community, using the CONTROL-CORE IDE, using the Contribute Action (by pushing the "Contribute" button in concore editor).
