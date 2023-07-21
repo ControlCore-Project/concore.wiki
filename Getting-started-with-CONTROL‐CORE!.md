@@ -29,7 +29,7 @@ Please read the respective documentation [here](https://control-core.readthedocs
 
 Please note the ReadTheDocs documentation source code is configured from (here)[https://github.com/pradeeban/documentation/], a fork of the respective [documentation](https://github.com/ControlCore-Project/documentation/) repository at controlcore-project.
 
-Want your changes in the ReadTheDocs? Send a pull request (to that repository)[https://github.com/pradeeban/documentation/] and alert Pradeeban. Once Pradeeban merges your pull request and clicks a button, your documentation will be live in the [ReadTheDocs]((https://control-core.readthedocs.io/)! Please make sure you are aware of the rst format before such pull requests, though.
+Want your changes in the ReadTheDocs? Send a pull request (to that repository)[https://github.com/pradeeban/documentation/] and alert Pradeeban. Once Pradeeban merges your pull request and clicks a button, your documentation will be live in the [ReadTheDocs](https://control-core.readthedocs.io/)! Please make sure you are aware of the rst format before such pull requests, though.
 
 # Mediator
 
