@@ -4,7 +4,7 @@ CONTROL-CORE is an Integrated Development Environment (IDE) for closed-loop neur
 
 Are you new to CONTROL-CORE? Then you are in the right place. Let's get started. Here we will provide you with some helpful pointers to get started.
 
-CONTROL-CORE is a collection of project repositories.
+CONTROL-CORE is a collection of project repositories, working towards providing a modular IDE for control systems.
 
 # concore
 At the core is the concore repository. This repository!
@@ -19,11 +19,11 @@ Head to our [ReadTheDocs](https://control-core.readthedocs.io/en/latest/index.ht
 
 # concore editor
 
-concore editor functions as the front end for concore. You just need to open it on browser and run it. 
+[concore editor](https://github.com/ControlCore-Project/concore-editor/) functions as the front end for concore. 
 
-How to run concore editor to compose and run neuromodulation control systems?
+Want to try concore-editor? Just open [it](http://controlcore-project.github.io/concore-editor) in Chrome and test it out! Please note that only Chrome is officially supported. If you open concore editor in other browsers, certain functionality may not be readily available.
 
-Please read the respective documentation [here](https://control-core.readthedocs.io/en/latest/concoreeditor.html).
+How to run concore editor to compose and run neuromodulation control systems? Please read the respective documentation [here](https://control-core.readthedocs.io/en/latest/concoreeditor.html).
 
 # Documentation
 
@@ -50,3 +50,10 @@ The Mediator implementation is probably too complex for its current purpose. It 
 # concore-studies
 
 [concore-studies](https://github.com/ControlCore-Project/concore-studies) repository is a place to curate community-contributed studies. For now, it may appear nearly empty. But it has the workflows configured. Please do not try to commit any studies to it manually. The contributions come from the community, using the CONTROL-CORE IDE, using the Contribute Action (by pushing the "Contribute" button in concore editor).
+
+
+# Contributions welcome!
+
+Please note that CONTROL-CORE was a product of largely two research developers' part-time work and six Google Summer of Code contributors. If you find a bug, please create a bug report. If you think you have a fix, feel free to create a pull request.
+
+Hope you will find CONTROL-CORE a pleasant IDE!
