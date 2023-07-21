@@ -31,6 +31,8 @@ Please note the ReadTheDocs documentation source code is configured from (here)[
 
 Want your changes in the ReadTheDocs? Send a pull request (to that repository)[https://github.com/pradeeban/documentation/] and alert Pradeeban. Once Pradeeban merges your pull request and clicks a button, your documentation will be live in the [ReadTheDocs](https://control-core.readthedocs.io/)! Please make sure you are aware of the rst format before such pull requests, though.
 
+Reading the entire [ReadTheDocs](https://control-core.readthedocs.io/) is a good idea too. However, please note that some of these pages may be actively developed. So, please tolerate any typos, and also feel free to send pull requests to fix those typos.
+
 # Mediator
 
 The Mediator is a cloud-based framework to facilitate inter-organization studies/workflows that span programs over the Internet.
