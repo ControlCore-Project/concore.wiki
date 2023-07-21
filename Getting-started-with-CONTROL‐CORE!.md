@@ -52,7 +52,7 @@ The Mediator implementation is probably too complex for its current purpose. It 
 [concore-studies](https://github.com/ControlCore-Project/concore-studies) repository is a place to curate community-contributed studies. For now, it may appear nearly empty. But it has the workflows configured. Please do not try to commit any studies to it manually. The contributions come from the community, using the CONTROL-CORE IDE, using the Contribute Action (by pushing the "Contribute" button in concore editor).
 
 
-# Contributions welcome!
+## Contributions welcome!
 
 Please note that CONTROL-CORE was a product of largely two research developers' part-time work and six Google Summer of Code contributors. If you find a bug, please create a bug report. If you think you have a fix, feel free to create a pull request.
 
