@@ -41,6 +41,10 @@ However, the exact information about the CONTROL-CORE Mediator deployment is in 
 
 The CONTROL-CORE website is hosted on AWS, on the same server as the Mediator. However, the Website is largely empty.
 
+Please do not attempt to modify the Mediator deployment, if you are familiar with the technology used. It is used only for the distributed executions over the Internet, and not needed for local executions. This also consists of two Docker instances of Kong and a Docker instances of Cassandra. Make sure to follow the steps carefully and to the point, if you have to restart the Mediator for any reason (most likely, if it has gone down on its own).
+
+The Mediator implementation is probably too complex for its current purpose. It was intended to do much more than what it currently does. Previously we envisioned it to evolve into a server deployment of CONTROL-CORE and provide integrated log in and API keys from OSPARC. We are not considering those features at this point.
+
 # concore-studies
 
 [concore-studies](https://github.com/ControlCore-Project/concore-studies) repository is a place to curate community-contributed studies. For now, it may appear nearly empty. But it has the workflows configured. Please do not try to commit any studies to it manually. The contributions come from the community, using the CONTROL-CORE IDE, using the Contribute Action (by pushing the "Contribute" button in concore editor).
