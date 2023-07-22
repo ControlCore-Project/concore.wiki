@@ -27,9 +27,9 @@ How to run concore editor to compose and run neuromodulation control systems? Pl
 
 # Documentation
 
-Please note the ReadTheDocs documentation source code is configured from (here)[https://github.com/pradeeban/documentation/], a fork of the respective [documentation](https://github.com/ControlCore-Project/documentation/) repository at controlcore-project.
+Please note the ReadTheDocs documentation source code is configured from [here](https://github.com/pradeeban/documentation/), a fork of the respective [documentation](https://github.com/ControlCore-Project/documentation/) repository at controlcore-project.
 
-Want your changes in the ReadTheDocs? Send a pull request (to that repository)[https://github.com/pradeeban/documentation/] and alert Pradeeban. Once Pradeeban merges your pull request and clicks a button, your documentation will be live in the [ReadTheDocs](https://control-core.readthedocs.io/)! Please make sure you are aware of the rst format before such pull requests, though.
+Want your changes in the ReadTheDocs? Send a pull request [to that repository](https://github.com/pradeeban/documentation/) and alert Pradeeban. Once Pradeeban merges your pull request and clicks a button, your documentation will be live in the [ReadTheDocs](https://control-core.readthedocs.io/)! Please make sure you are comfortable with the [rst](https://sphinx-tutorial.readthedocs.io/step-1/) format before making such pull requests, so that your pull requests will be merged.
 
 Reading the entire [ReadTheDocs](https://control-core.readthedocs.io/) is a good idea too. However, please note that some of these pages may be actively developed. So, please tolerate any typos, and also feel free to send pull requests to fix those typos.
 
